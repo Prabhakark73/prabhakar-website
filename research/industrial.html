@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ductile iron pipe failure analysis | Prabhakar Kumar</title>
+<meta name="description" content="Root-cause analysis of porosity in ductile iron pipes, Jindal SAW Gulf, with microstructure study and FEniCS solidification modelling.">
+<link rel="canonical" href="https://prabhakar-kr.vercel.app/research/industrial">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ductile iron pipe failure analysis | Prabhakar Kumar">
+<meta property="og:description" content="Root-cause analysis of porosity in ductile iron pipes, Jindal SAW Gulf, with microstructure study and FEniCS solidification modelling.">
+<meta property="og:url" content="https://prabhakar-kr.vercel.app/research/industrial">
+<meta property="og:image" content="https://prabhakar-kr.vercel.app/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Prabhakar Kumar</a>
+<nav id="nav" aria-label="Main"><ul><li><a href="../about.html">About</a></li><li><a href="../characterisation.html">Characterisation</a></li><li><a href="../research.html" aria-current="page">Research</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../publications.html">Publications</a></li><li><a href="../awards.html">Awards</a></li><li><a href="../contact.html">Contact</a></li></ul></nav>
+<button class="iconbtn" id="theme" type="button">Dark</button>
+<button class="iconbtn" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main id="main" class="wrap">
+<div class="pagehead"><p class="crumbs"><a href="../research.html">Back to Research</a></p><h1>Porosity in ductile iron pipes</h1><p class="lede">Research consultant on an industry-sponsored project at IIT Delhi for Jindal SAW Gulf LLC, 2023 to 2024.</p></div>
+<h2>The problem</h2>
+<p>Too many ductile iron pipes were failing quality checks. Large porosity was building up towards the inner surface as the pipe solidified.</p>
+<figure class="schematic"><svg viewBox="0 0 520 320" role="img" aria-label="Schematic pipe cross-section with pores concentrated near the inner surface">
+<circle cx="160" cy="160" r="130" fill="#6f808d"/><circle cx="160" cy="160" r="70" fill="var(--surface)"/>
+<g fill="var(--surface)"><circle cx="99.7" cy="206.1" r="2.3"/><circle cx="67.9" cy="138.4" r="1.2"/><circle cx="190.5" cy="67.2" r="1.2"/><circle cx="151.2" cy="82.9" r="3.9"/><circle cx="81.0" cy="98.1" r="1.2"/><circle cx="77.5" cy="173.8" r="1.5"/><circle cx="61.3" cy="129.5" r="1.2"/><circle cx="235.3" cy="91.3" r="1.2"/><circle cx="91.9" cy="111.2" r="2.2"/><circle cx="188.6" cy="91.2" r="2.1"/><circle cx="242.5" cy="158.6" r="1.8"/><circle cx="105.8" cy="100.4" r="2.1"/><circle cx="126.1" cy="231.2" r="3.0"/><circle cx="254.1" cy="198.4" r="1.2"/><circle cx="167.5" cy="254.3" r="1.2"/><circle cx="149.0" cy="44.4" r="1.2"/><circle cx="98.6" cy="102.0" r="2.8"/><circle cx="87.5" cy="186.6" r="2.1"/><circle cx="119.4" cy="232.5" r="1.4"/><circle cx="236.6" cy="151.2" r="2.9"/><circle cx="230.9" cy="185.6" r="2.4"/><circle cx="247.5" cy="183.0" r="1.6"/><circle cx="216.0" cy="214.1" r="3.1"/><circle cx="254.7" cy="152.6" r="1.2"/><circle cx="234.0" cy="177.5" r="3.0"/><circle cx="197.1" cy="93.5" r="3.2"/><circle cx="207.7" cy="218.9" r="2.0"/><circle cx="262.8" cy="153.9" r="1.2"/><circle cx="185.8" cy="61.8" r="1.2"/><circle cx="180.2" cy="240.8" r="3.1"/><circle cx="99.7" cy="259.6" r="1.2"/><circle cx="198.1" cy="71.6" r="1.2"/><circle cx="149.7" cy="249.0" r="2.3"/><circle cx="262.8" cy="141.1" r="1.2"/><circle cx="232.6" cy="106.5" r="1.2"/><circle cx="257.7" cy="199.0" r="1.2"/><circle cx="158.0" cy="71.3" r="2.4"/><circle cx="226.7" cy="124.6" r="1.9"/><circle cx="196.8" cy="66.8" r="1.2"/><circle cx="241.3" cy="173.6" r="1.5"/><circle cx="217.4" cy="94.6" r="2.1"/><circle cx="179.8" cy="77.3" r="1.8"/><circle cx="234.2" cy="144.0" r="2.1"/><circle cx="173.5" cy="79.9" r="1.6"/><circle cx="127.6" cy="255.1" r="1.2"/><circle cx="200.1" cy="230.2" r="3.5"/><circle cx="137.6" cy="71.4" r="1.2"/><circle cx="82.6" cy="166.6" r="3.6"/><circle cx="162.4" cy="242.9" r="3.1"/><circle cx="125.0" cy="243.4" r="2.2"/><circle cx="70.6" cy="194.0" r="1.2"/><circle cx="110.2" cy="79.3" r="1.2"/><circle cx="69.8" cy="113.4" r="1.2"/><circle cx="87.9" cy="210.6" r="2.5"/><circle cx="252.2" cy="132.2" r="1.2"/><circle cx="82.5" cy="121.2" r="2.7"/><circle cx="238.4" cy="230.8" r="1.2"/><circle cx="93.2" cy="99.0" r="2.1"/><circle cx="93.7" cy="204.4" r="3.0"/><circle cx="122.9" cy="254.2" r="1.2"/><circle cx="193.0" cy="86.9" r="2.2"/><circle cx="192.5" cy="233.7" r="2.8"/><circle cx="100.0" cy="228.7" r="2.1"/><circle cx="240.4" cy="196.4" r="2.6"/><circle cx="61.5" cy="84.8" r="1.2"/><circle cx="220.0" cy="241.3" r="1.2"/><circle cx="247.7" cy="137.1" r="1.3"/><circle cx="229.2" cy="208.2" r="1.3"/><circle cx="137.1" cy="86.4" r="3.7"/><circle cx="231.0" cy="92.0" r="1.2"/><circle cx="145.9" cy="75.5" r="2.2"/><circle cx="206.7" cy="90.7" r="2.3"/><circle cx="211.5" cy="99.0" r="2.3"/><circle cx="171.1" cy="258.1" r="1.2"/><circle cx="254.0" cy="109.3" r="1.2"/><circle cx="87.9" cy="107.5" r="1.2"/><circle cx="236.7" cy="99.1" r="1.3"/><circle cx="252.6" cy="212.1" r="1.2"/><circle cx="250.6" cy="147.7" r="1.9"/><circle cx="150.6" cy="72.3" r="1.2"/><circle cx="107.4" cy="223.8" r="3.2"/><circle cx="132.1" cy="249.5" r="1.2"/><circle cx="94.5" cy="92.4" r="1.7"/><circle cx="157.1" cy="237.9" r="3.0"/><circle cx="69.8" cy="160.4" r="1.2"/></g>
+<g stroke="var(--soft)" stroke-width="1.2" fill="none"><path d="M252 68 L330 50"/><path d="M232 160 L330 160"/><path d="M243 212 L330 262"/></g>
+<g fill="var(--ink)" font-size="15"><text x="336" y="55">Outer surface</text><text x="336" y="156">Porosity builds up</text><text x="336" y="176">towards the inside</text><text x="336" y="267">Pipe wall</text></g>
+</svg><figcaption>Schematic cross-section drawn for illustration. It is not a micrograph or measured data.</figcaption></figure>
+<h2>What I did</h2><ul class="list"><li>Studied how the porosity formed during solidification</li><li>Characterised the microstructure with SEM, EDX, optical microscopy and ImageJ</li><li>Modelled solidification and thermal gradients in FEniCS</li><li>Built a graphical interface to simulate user-defined cooling curves</li><li>Suggested a change to the solidification procedure through an optimised cooling rate</li></ul>
+<h2>Result</h2>
+<p>The quality pass rate rose from 65% to 85%.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<span>&copy; 2026 Prabhakar Kumar</span>
+<span><a href="mailto:prabhakark73@gmail.com">Email</a><a href="https://www.linkedin.com/in/prabhakark73" target="_blank" rel="noopener">LinkedIn</a><a href="https://scholar.google.com/citations?user=1GW3fGYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></span>
+</div></footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

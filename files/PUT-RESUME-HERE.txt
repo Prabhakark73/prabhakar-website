@@ -1,0 +1,2 @@
+Save your resume in this folder as: Prabhakar-Kumar-Resume.pdf
+The "Download resume" button then appears by itself after you redeploy.

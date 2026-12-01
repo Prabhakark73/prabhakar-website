@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prabhakar-kr.vercel.app/sitemap.xml
